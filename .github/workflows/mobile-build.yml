@@ -80,7 +80,7 @@ jobs:
           log-name: ${{ matrix.build-target }}-Build
           build-target: ${{ matrix.build-target }}
           args: -quit -batchmode -executeMethod Buildalon.Editor.BuildPipeline.UnityPlayerBuildTools.StartCommandLineBuild${{ matrix.build-args }}
-      - uses: buildalon/unity-xcode-builder@v1
+      - uses: buildalon/unity-xcode-builder@v2
         if: matrix.build-target == 'iOS'
         with:
           export-option: debugging
